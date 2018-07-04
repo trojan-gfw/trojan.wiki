@@ -12,7 +12,7 @@ make
 make install
 ```
 
-If you encounter linker errors, you may need to patch the `CMakeLists.txt` before `cmake .`:
+If you encounter linker errors, you may need to patch the `CMakeLists.txt` before `cmake`:
 ```patch
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
