@@ -1,4 +1,4 @@
-The Trojan Protocol hasn't yet been implemented in various mobile platforms. It would be unlikely for the implementations to come out soon because of the complexity it involves (trying to implement a session layer protocol on top of a network layer interface). But there are still some ways (or workarounds) you can utilize trojan on systems like Android, iOS, etc.
+The Trojan Protocol has yet been implemented on any mobile platforms. It would be unlikely for the implementations to come out soon because of the complexity it involves (trying to implement a session layer protocol on top of a network layer interface). But there are still some ways (or workarounds) you can utilize trojan on systems like Android, iOS, etc.
 
 ## Android
 
