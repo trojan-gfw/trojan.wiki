@@ -1,4 +1,4 @@
-The Trojan Protocol has yet been implemented on any mobile platforms. It would be unlikely for an implementation to come out any time soon, due to the complexity involved (trying to implement a session layer protocol on top of a network layer interface). But there are still some ways (or workarounds) you can utilize trojan on systems like Android, iOS, etc.
+The Trojan Protocol has yet to be implemented on any mobile platforms. It would be unlikely for an implementation to come out any time soon, due to the complexity involed. (i.e g to implement a session layer protocol on top of a network layer interface). However, there are still various of workarounds which you can use to make Trojan run on Android, iOS or other platforms.
 
 ## Android
 
@@ -26,7 +26,7 @@ If you encounter linker errors, you may need to patch the `CMakeLists.txt` befor
      if(STATIC)
 ```
 
-Next, use [Privoxy](https://www.privoxy.org) to [convert SOCKS5 proxy to HTTP proxy](https://www.privoxy.org/user-manual/config.html#SOCKS) and set system proxy settings to privoxy address and port.
+Next, use [Privoxy](https://www.privoxy.org) to [convert SOCKS5 proxy to HTTP proxy](https://www.privoxy.org/user-manual/config.html#SOCKS), and set system proxy settings to privoxy address and port.
 
 Privoxy can be installed via
 ```bash
@@ -35,7 +35,9 @@ apt install privoxy
 
 ## iOS
 
-iOS has more restrictions than Android. Therefore, the only way to use trojan is to get a computer in the same LAN to run trojan and then either:
+iOS has more restrictions than Android. Therefore, the only way to use trojan is to setup a computer on the same LAN to run trojan and then either:
 
-- Convert SOCKS5 proxy to HTTP proxy by the same means introduced above and set the system proxy settings, or
+- Convert SOCKS5 proxy to HTTP proxy by the same means introduced above and set the system proxy settings
+
+OR  
 - Use apps like [Potatso](https://potatso.com/en/) to redirect network flow to the SOCKS5 proxy.
