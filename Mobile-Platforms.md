@@ -8,7 +8,6 @@ apt install git clang cmake boost-dev openssl-dev
 git clone https://github.com/trojan-gfw/trojan
 cd trojan/
 cmake -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr .
-make
 make install
 ```
 
