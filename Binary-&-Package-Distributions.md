@@ -18,19 +18,15 @@ sudo pacman -S trojan
 
 ### Gentoo Linux
 
-Open `/etc/portage/repos.conf/layman.conf` and add
+Install `layman` and add `trojan-gentoo` overlay:
 ```
-[trojan-gentoo]
-priority = 50
-location = /var/lib/layman/trojan-gentoo
-sync-type = git
-sync-uri = https://github.com/trojan-gfw/trojan-gentoo
-auto-sync = Yes
+emerge -av layman
+layman -S
+layman -a trojan-gentoo
 ```
-then sync and install
-```bash
-sudo emerge --sync
-sudo emerge -av net-proxy/trojan
+And then install it:
+```
+emerge -av trojan
 ```
 
 ### AOSC OS
