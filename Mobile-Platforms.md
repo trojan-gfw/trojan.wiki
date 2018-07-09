@@ -19,7 +19,7 @@ If you encounter linker errors, you may need to patch the `CMakeLists.txt` befor
  find_package(OpenSSL 1.0.2 REQUIRED)
  include_directories(${OPENSSL_INCLUDE_DIR})
  target_link_libraries(trojan ${OPENSSL_LIBRARIES})
-+target_link_libraries(trojan -latomic)
++target_link_libraries(trojan atomic)
  if(WIN32)
      target_link_libraries(trojan wsock32 ws2_32 crypt32)
      if(STATIC)
