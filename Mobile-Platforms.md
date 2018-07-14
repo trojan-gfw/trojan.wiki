@@ -4,7 +4,7 @@ The Trojan Protocol has yet to be implemented on any mobile platforms. It would 
 
 Trojan can be compiled in [Termux](https://termux.com), an Android terminal emulator. Follow these steps to build and install it:
 ```bash
-apt install git clang cmake boost-dev openssl-dev
+apt install git clang cmake boost-dev openssl-dev mariadb
 git clone https://github.com/trojan-gfw/trojan
 cd trojan/
 cmake -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr .
