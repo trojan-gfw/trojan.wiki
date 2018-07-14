@@ -39,15 +39,3 @@ sudo apt-get install trojan
 ## macOS & Windows (>=Vista)
 
 https://github.com/trojan-gfw/trojan/releases/latest
-
-### macOS Install Script
-
-```bash
-sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/trojan-gfw/trojan-macos-install/master/install.sh)"
-```
-
-### Brew tap
-
-```bash
-brew install trojan-gfw/trojan/trojan
-```
