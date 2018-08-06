@@ -20,13 +20,13 @@ sudo pacman -S trojan
 
 Install `layman` and add `trojan-gentoo` overlay:
 ```
-emerge -av layman
-layman -S
-layman -a trojan-gentoo
+sudo emerge -av layman
+sudo layman -S
+sudo layman -a trojan-gentoo
 ```
 And then install it:
 ```
-emerge -av trojan
+sudo emerge -av trojan
 ```
 
 ### AOSC OS
@@ -41,6 +41,7 @@ sudo apt-get install trojan
 ```
 sudo dnf copr enable fei1yang/trojan 
 sudo dnf in trojan
+```
 
 ## macOS & Windows (>=Vista)
 
