@@ -36,6 +36,12 @@ You need to enable testing repo and run
 sudo apt-get install trojan
 ```
 
+### Fedora
+
+```
+sudo dnf copr enable fei1yang/trojan 
+sudo dnf in trojan
+
 ## macOS & Windows (>=Vista)
 
 https://github.com/trojan-gfw/trojan/releases/latest
