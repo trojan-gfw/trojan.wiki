@@ -15,14 +15,14 @@ If you encounter linker errors, you may need to patch the `CMakeLists.txt` befor
 ```patch
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -19,6 +19,7 @@
+@@ -18,6 +18,7 @@ set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${CMAKE_SOURCE_DIR}/cmake/")
  find_package(MySQL REQUIRED)
  include_directories(${MYSQL_INCLUDE_DIR})
  target_link_libraries(trojan ${MYSQL_LIBRARIES})
 +target_link_libraries(trojan atomic)
  if(WIN32)
      target_link_libraries(trojan wsock32 ws2_32 crypt32)
-     if(STATIC)
+ else()
 ```
 
 Next, use [Privoxy](https://www.privoxy.org) to [convert SOCKS5 proxy to HTTP proxy](https://www.privoxy.org/user-manual/config.html#SOCKS), and set system proxy settings to privoxy address and port.
