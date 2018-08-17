@@ -4,26 +4,21 @@ The Trojan Protocol has yet to be implemented on any mobile platforms. It would 
 
 Trojan can be compiled in [Termux](https://termux.com), an Android terminal emulator. Follow these steps to build and install it:
 ```bash
---- a/CMakeLists.txt
-+++ b/CMakeLists.txt
-@@ -41,6 +41,7 @@ if(ENABLE_MYSQL)
-     target_link_libraries(trojan ${MYSQL_LIBRARIES})
-     add_definitions(-DENABLE_MYSQL)
- endif()
-+target_link_libraries(trojan atomic)
- if(WIN32)
-     target_link_libraries(trojan wsock32 ws2_32 crypt32)
- else()
+apt install git clang cmake boost-dev openssl-dev mariadb-dev
+git clone https://github.com/trojan-gfw/trojan
+cd trojan/
+cmake -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr -DMYSQL_INCLUDE_DIR=/data/data/com.termux/files/usr/include/mariadb .
+make install
 ```
 
 If you encounter linker errors, you may need to patch the `CMakeLists.txt` before `cmake`:
 ```patch
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -18,6 +18,7 @@ set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${CMAKE_SOURCE_DIR}/cmake/")
- find_package(MySQL REQUIRED)
- include_directories(${MYSQL_INCLUDE_DIR})
- target_link_libraries(trojan ${MYSQL_LIBRARIES})
+@@ -41,6 +41,7 @@ if(ENABLE_MYSQL)
+     target_link_libraries(trojan ${MYSQL_LIBRARIES})
+     add_definitions(-DENABLE_MYSQL)
+ endif()
 +target_link_libraries(trojan atomic)
  if(WIN32)
      target_link_libraries(trojan wsock32 ws2_32 crypt32)
