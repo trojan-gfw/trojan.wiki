@@ -1,1 +1,0 @@
-https://trojan-gfw.github.io/trojan-config-gen/
