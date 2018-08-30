@@ -15,7 +15,7 @@ If you encounter linker errors, you may need to patch the `CMakeLists.txt` befor
 ```patch
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -41,6 +41,7 @@ if(ENABLE_MYSQL)
+@@ -42,6 +42,7 @@ if(ENABLE_MYSQL)
      target_link_libraries(trojan ${MYSQL_LIBRARIES})
      add_definitions(-DENABLE_MYSQL)
  endif()
