@@ -2,7 +2,7 @@
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/trojan.svg)](https://repology.org/metapackage/trojan)
 
-### Ubuntu 16.04, 18.04, 18.10
+### Ubuntu (>=18.04)
 
 ```bash
 sudo add-apt-repository ppa:greaterfire/trojan
