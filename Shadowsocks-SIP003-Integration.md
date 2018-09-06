@@ -1,4 +1,4 @@
-**Warning: this experimental integration is nowhere near standard, and the functionality is added purely for fun, so do not expect any useful support.**
+**Warning: this experimental integration is nowhere near standard, and the functionality is added purely for fun, so do not expect any useful support. ([#8](https://github.com/trojan-gfw/trojan/issues/8))**
 
 The whole thing works like this:
 ```
