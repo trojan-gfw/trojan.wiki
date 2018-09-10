@@ -2,11 +2,9 @@
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/trojan.svg)](https://repology.org/metapackage/trojan)
 
-### Ubuntu (>=18.04)
+### AOSC OS
 
 ```bash
-sudo add-apt-repository ppa:greaterfire/trojan
-sudo apt-get update
 sudo apt-get install trojan
 ```
 
@@ -16,31 +14,41 @@ sudo apt-get install trojan
 sudo pacman -S trojan
 ```
 
-### Gentoo Linux
+#### AUR
 
-Install `layman` and add `trojan-gentoo` overlay:
-```
-sudo emerge -av layman
-sudo layman -S
-sudo layman -a trojan-gentoo
-```
-And then install it:
-```
-sudo emerge -av trojan
-```
-
-### AOSC OS
-
-You need to enable testing repo and run
 ```bash
-sudo apt-get install trojan
+$(AURHelper) -S trojan-git
 ```
 
 ### Fedora
 
-```
+```bash
 sudo dnf copr enable fei1yang/trojan 
 sudo dnf in trojan
+```
+
+### Gentoo
+
+Install `layman` and add `trojan-gentoo` overlay:
+
+```bash
+sudo emerge -av layman
+sudo layman -S
+sudo layman -a trojan-gentoo
+```
+
+and then install it:
+
+```bash
+sudo emerge -av trojan
+```
+
+### Ubuntu (>=18.04)
+
+```bash
+sudo add-apt-repository ppa:greaterfire/trojan
+sudo apt-get update
+sudo apt-get install trojan
 ```
 
 ## macOS & Windows (>=Vista)
