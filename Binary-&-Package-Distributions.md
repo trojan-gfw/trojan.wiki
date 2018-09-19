@@ -51,6 +51,18 @@ sudo apt-get update
 sudo apt-get install trojan
 ```
 
+## Chrome OS
+You need to enable the "Linux(beta)" in the settings, Then open the terminal run:
+```bash
+sudo -i
+apt update
+apt -y install git g++ cmake libboost-dev libboost-system-dev libboost-program-options-dev libssl-dev default-libmysqlclient-dev
+git clone https://github.com/trojan-gfw/trojan.git
+cd trojan/
+cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DSYSTEMD_SERVICE=ON .
+make install
+```
+
 ## macOS & Windows (>=Vista)
 
 https://github.com/trojan-gfw/trojan/releases/latest
