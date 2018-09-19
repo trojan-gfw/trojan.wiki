@@ -20,6 +20,14 @@ sudo pacman -S trojan
 $(AURHelper) -S trojan-git
 ```
 
+#### Debian
+
+Enable `testing` repo and run
+
+```bash
+sudo apt-get install trojan
+```
+
 ### Fedora
 
 ```bash
