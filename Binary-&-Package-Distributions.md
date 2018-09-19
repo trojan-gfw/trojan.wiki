@@ -20,7 +20,7 @@ sudo pacman -S trojan
 $(AURHelper) -S trojan-git
 ```
 
-#### Debian
+### Debian
 
 Enable `testing` repo and run
 
