@@ -37,16 +37,6 @@ sudo dnf in trojan
 
 ### Gentoo
 
-Install `layman` and add `trojan-gentoo` overlay:
-
-```bash
-sudo emerge -av layman
-sudo layman -S
-sudo layman -a trojan-gentoo
-```
-
-and then install it:
-
 ```bash
 sudo emerge -av trojan
 ```
