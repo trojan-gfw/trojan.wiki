@@ -38,6 +38,7 @@ sudo dnf in trojan
 ### Gentoo
 
 ```bash
+sudo emerge --sync
 sudo emerge -av trojan
 ```
 
