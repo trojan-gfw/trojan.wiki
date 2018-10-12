@@ -51,8 +51,11 @@ sudo apt-get install trojan
 ```
 
 ## Chrome OS
+There are two ways: 
 
-You need to enable the `Linux (beta)` in the settings, and run in the terminal:
+1. Use [crouton](https://github.com/dnschneid/crouton) install a linux chroot environment, and install trojan just like a normal linux.
+
+2. For google's `Linux (beta)`, you need to enable it  in the settings, and run in the terminal:
 
 ```bash
 sudo -i
@@ -63,6 +66,16 @@ cd trojan/
 cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DSYSTEMD_SERVICE=ON .
 make install
 ```
+or you can upgrade it to debian buster:
+```
+sudo -i
+apt update && apt dist-upgrade
+cp /etc/apt/sources.list /etc/apt/sources.list.bak
+sed  -i 's/stretch/buster/g' /etc/apt/sources.list
+apt update && apt dist-upgrade
+apt install trojan
+```
+***NOTE: The IP of socks5 proxy is not `127.0.0.1`,  check it by running `ifconfig` or `ip address`***
 
 ## macOS & Windows (>=Vista)
 
