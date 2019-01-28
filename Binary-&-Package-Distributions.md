@@ -23,6 +23,7 @@ $(AURHelper) -S trojan-git
 ### Debian
 Debian >=10:
 ```bash
+sudo apt update
 sudo apt install trojan
 ```
 Debian >=9:
@@ -33,7 +34,7 @@ dget http://ftp.us.debian.org/debian/pool/main/t/trojan/trojan_1.10.0-1.dsc
 dpkg-source -x trojan_1.10.0-1.dsc && cd trojan-1.10.0/
 dpkg-buildpackage -us -uc -d
 sudo dpkg -i ../trojan_1.10.0-1_amd64.deb
-# sudo apt purge devscripts debhelper cmake# you can remove it now
+# sudo apt purge devscripts debhelper cmake # you can remove it now
 ```
 
 ### Fedora
