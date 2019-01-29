@@ -21,20 +21,21 @@ $(AURHelper) -S trojan-git
 ```
 
 ### Debian
-Debian >=10:
+#### 10
+
 ```bash
-sudo apt update
 sudo apt install trojan
 ```
-Debian >=9:
+
+#### <= 9
+
 ```bash
-sudo apt update
-sudo apt install devscripts debhelper cmake libboost-system-dev libboost-program-options-dev libssl-dev default-libmysqlclient-dev
+sudo apt install build-essential devscripts debhelper cmake libboost-system-dev libboost-program-options-dev libssl-dev default-libmysqlclient-dev
 dget http://ftp.us.debian.org/debian/pool/main/t/trojan/trojan_1.10.0-1.dsc
 dpkg-source -x trojan_1.10.0-1.dsc && cd trojan-1.10.0/
 dpkg-buildpackage -us -uc -d
 sudo dpkg -i ../trojan_1.10.0-1_amd64.deb
-# sudo apt purge devscripts debhelper cmake # you can remove it now
+sudo apt purge devscripts debhelper cmake # you can remove it now
 ```
 
 ### Fedora
