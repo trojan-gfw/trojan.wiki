@@ -30,7 +30,7 @@ sudo apt install trojan
 #### <= 9
 
 ```bash
-sudo apt install build-essential devscripts debhelper cmake libboost-system-dev libboost-program-options-dev libssl-dev default-libmysqlclient-dev
+sudo apt install build-essential devscripts debhelper cmake libboost-system-dev libboost-program-options-dev libssl-dev default-libmysqlclient-dev python3 curl openssl
 dget http://ftp.us.debian.org/debian/pool/main/t/trojan/trojan_1.10.0-1.dsc
 dpkg-source -x trojan_1.10.0-1.dsc && cd trojan-1.10.0/
 dpkg-buildpackage -us -uc -d
