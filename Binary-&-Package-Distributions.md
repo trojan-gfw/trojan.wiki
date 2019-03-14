@@ -38,13 +38,6 @@ sudo dpkg -i ../trojan_1.10.0-1_amd64.deb
 sudo apt purge devscripts debhelper cmake # you can remove it now
 ```
 
-### Fedora
-
-```bash
-sudo dnf copr enable fei1yang/trojan 
-sudo dnf in trojan
-```
-
 ### Gentoo
 
 ```bash
