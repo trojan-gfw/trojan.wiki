@@ -36,9 +36,11 @@ apt install privoxy
 
 ## iOS
 
+**[Pharos Pro](https://itunes.apple.com/app/pharos-pro/id1456610173?ls=1&mt=8) has implemented trojan protocol.**
+
 [Shadowrocket](https://itunes.apple.com/us/app/shadowrocket/id932747118?mt=8) seems to have implemented trojan protocol. Now it is in the TestFlight stage.
 
-[Pharos Pro](https://pharos.gitbook.io/project/) has implemented trojan protocol. Now it is in the TestFlight stage.
+
 
 ~~iOS has more restrictions than Android. Therefore, the only way to use trojan is to setup a computer on the same LAN to run trojan and then either:~~
 
