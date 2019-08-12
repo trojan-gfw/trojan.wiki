@@ -30,8 +30,9 @@ sudo apt install trojan
 #### <= 9
 
 ```bash
-export TROJAN_DEBIAN_VERSION="1.10.0-3"
+TROJAN_DEBIAN_VERSION="1.10.0-3"
 
+sudo apt update
 sudo apt install build-essential devscripts debhelper cmake libboost-system-dev libboost-program-options-dev libssl-dev default-libmysqlclient-dev python3 curl openssl
 dget http://ftp.us.debian.org/debian/pool/main/t/trojan/trojan_${TROJAN_DEBIAN_VERSION}.dsc
 dpkg-source -x trojan_${TROJAN__DEBIAN_VERSION}.dsc trojan-${TROJAN_DEBIAN_VERSION}
