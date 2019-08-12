@@ -30,11 +30,14 @@ sudo apt install trojan
 #### <= 9
 
 ```bash
+export TROJAN_DEBIAN_VERSION="1.10.0-3"
+
 sudo apt install build-essential devscripts debhelper cmake libboost-system-dev libboost-program-options-dev libssl-dev default-libmysqlclient-dev python3 curl openssl
-dget http://ftp.us.debian.org/debian/pool/main/t/trojan/trojan_1.10.0-3.dsc
-dpkg-source -x trojan_1.10.0-3.dsc && cd trojan-1.10.0/
+dget http://ftp.us.debian.org/debian/pool/main/t/trojan/trojan_${TROJAN_DEBIAN_VERSION}.dsc
+dpkg-source -x trojan_${TROJAN__DEBIAN_VERSION}.dsc trojan-${TROJAN_DEBIAN_VERSION}
+cd trojan-${TROJAN_DEBIAN_VERSION}/
 dpkg-buildpackage -us -uc -d
-sudo dpkg -i ../trojan_1.10.0-3_amd64.deb
+sudo dpkg -i ../trojan_${TROJAN_DEBIAN_VERSION}_$(dpkg-architecture -q DEB_BUILD_ARCH).deb
 sudo apt purge devscripts debhelper cmake # you can remove it now
 ```
 
@@ -47,6 +50,7 @@ sudo emerge -av trojan
 
 ### Ubuntu
 
+**Not for Debian**
 #### 18.10 & 19.04
 
 ```bash
