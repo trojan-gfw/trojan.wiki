@@ -31,7 +31,93 @@ if(ENABLE_MYSQL)
  else()
 ```
 
-Next, use [Privoxy](https://www.privoxy.org) to [convert SOCKS5 proxy to HTTP proxy](https://www.privoxy.org/user-manual/config.html#SOCKS), and set system proxy settings to privoxy address and port.
+Next, 
+If you need bypass china domain/ip and local network,use [Kitsunebi-android](https://github.com/eycorsican/kitsunebi-android) with this custom config.
+```config
+{
+  "inbounds": [
+    {
+      "port": 1081, //If this port is occupied,you can patch it.
+      "protocol": "socks",
+      "sniffing": {
+        "enabled": true,
+        "destOverride": [
+          "http",
+          "tls"
+        ]
+      },
+      "settings": {
+        "auth": "noauth"
+      },
+      "tag": "1"
+    }
+  ],
+  "outbounds": [
+    {
+      "protocol": "socks",
+      "settings": {
+        "servers": [
+          {
+            "address": "127.0.0.1",
+            "port": -----replace with the value of "local_port" in your client config-----
+          }
+        ]
+      },
+      "tag": "2"
+    },
+    {
+      "protocol": "freedom",
+      "settings": {},
+      "tag": "3"
+    }
+  ],
+  "dns": {
+    "servers": [
+      {
+        "address": "114.114.114.114",
+        "port": 53,
+        "domains": [
+          "geoip:cn"
+        ]
+      },
+      "8.8.8.8",
+      "1.1.1.1"
+    ]
+  },
+  "routing": {
+    "strategy": "rules",
+    "domainStrategy": "AsIs",
+    "settings": {
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private",
+            "geoip:cn"
+          ],
+          "outboundTag": "3"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "-----replace with your trojan domain-----"
+          ],
+          "port": -----replace with your trojan port-----,
+          "network": "tcp",
+          "outboundTag": "3"
+        },
+        {
+          "type": "field",
+          "inboundTag": "1",
+          "outboundTag": "2"
+        }
+      ]
+    }
+  }
+}
+```
+
+If you needn't bypass china domain/ip and local network,use [Privoxy](https://www.privoxy.org) to [convert SOCKS5 proxy to HTTP proxy](https://www.privoxy.org/user-manual/config.html#SOCKS), and set system proxy settings to privoxy address and port.
 
 Privoxy can be installed via
 ```bash
