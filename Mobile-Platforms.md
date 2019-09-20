@@ -21,9 +21,7 @@ make install
 
 If you encounter linker errors, you may need to patch the `CMakeLists.txt` before `cmake`:
 ```patch
---- a/CMakeLists.txt
-+++ b/CMakeLists.txt
-@@ -43,6 +43,7 @@ if(ENABLE_MYSQL)
+if(ENABLE_MYSQL)
      target_link_libraries(trojan ${MYSQL_LIBRARIES})
      add_definitions(-DENABLE_MYSQL)
  endif()
