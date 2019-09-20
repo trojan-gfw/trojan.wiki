@@ -39,13 +39,6 @@ If you need bypass china domain/ip and local network,use [Kitsunebi-android](htt
     {
       "port": 1081, //If this port is occupied,you can patch it.
       "protocol": "socks",
-      "sniffing": {
-        "enabled": true,
-        "destOverride": [
-          "http",
-          "tls"
-        ]
-      },
       "settings": {
         "auth": "noauth"
       },
