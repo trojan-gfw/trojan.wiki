@@ -6,7 +6,13 @@
 
 Trojan can be compiled in [Termux](https://termux.com), an Android terminal emulator. Follow these steps to build and install it:
 ```bash
-apt install git clang cmake boost-dev openssl-dev
+apt install wget git clang cmake openssl
+wget https://mirrors.ustc.edu.cn/termux/dists/stable/main/binary-aarch64/boost_1.70.0-5_aarch64.deb
+wget https://mirrors.ustc.edu.cn/termux/dists/stable/main/binary-aarch64/boost-dev_1.70.0-4_aarch64.deb
+chmod 777 boost_1.70.0-5_aarch64.deb
+chmod 777 boost-dev_1.70.0-4_aarch64.deb
+dpkg -i ./boost_1.70.0-5_aarch64.deb
+dpkg -i ./boost-dev_1.70.0-4_aarch64.deb
 git clone https://github.com/trojan-gfw/trojan
 cd trojan/
 cmake -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr -DENABLE_MYSQL=OFF .
