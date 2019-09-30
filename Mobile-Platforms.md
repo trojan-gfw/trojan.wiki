@@ -35,16 +35,6 @@ Next,
 If you need bypass china domain/ip and local network,use [Kitsunebi-android](https://github.com/eycorsican/kitsunebi-android) with this custom config.
 ```config
 {
-  "inbounds": [
-    {
-      "port": 1081, //If this port is occupied,you can patch it.
-      "protocol": "socks",
-      "settings": {
-        "auth": "noauth"
-      },
-      "tag": "1"
-    }
-  ],
   "outbounds": [
     {
       "protocol": "socks",
@@ -56,12 +46,12 @@ If you need bypass china domain/ip and local network,use [Kitsunebi-android](htt
           }
         ]
       },
-      "tag": "2"
+      "tag": "proxy"
     },
     {
       "protocol": "freedom",
       "settings": {},
-      "tag": "3"
+      "tag": "direct"
     }
   ],
   "dns": {
@@ -70,16 +60,22 @@ If you need bypass china domain/ip and local network,use [Kitsunebi-android](htt
         "address": "114.114.114.114",
         "port": 53,
         "domains": [
-          "geoip:cn"
+          "geosite:geolocation-cn"
         ]
       },
-      "8.8.8.8",
-      "1.1.1.1"
+      {
+        "address": "8.8.8.8",
+        "port": 53,
+        "domains": [
+          "geosite:geolocation-!cn"
+        ]
+      },
+      "114.114.114.114"
     ]
   },
   "routing": {
     "strategy": "rules",
-    "domainStrategy": "AsIs",
+    "domainStrategy": "IPIfNonMatch",
     "settings": {
       "rules": [
         {
@@ -88,7 +84,7 @@ If you need bypass china domain/ip and local network,use [Kitsunebi-android](htt
             "geoip:private",
             "geoip:cn"
           ],
-          "outboundTag": "3"
+          "outboundTag": "direct"
         },
         {
           "type": "field",
@@ -97,12 +93,12 @@ If you need bypass china domain/ip and local network,use [Kitsunebi-android](htt
           ],
           "port": -----replace with your trojan port-----,
           "network": "tcp",
-          "outboundTag": "3"
+          "outboundTag": "direct"
         },
         {
           "type": "field",
-          "inboundTag": "1",
-          "outboundTag": "2"
+          "inboundTag": "tunsocks",
+          "outboundTag": "proxy"
         }
       ]
     }
