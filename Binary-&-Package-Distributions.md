@@ -112,3 +112,5 @@ There are two ways:
 ## macOS & Windows (>=Vista)
 
 https://github.com/trojan-gfw/trojan/releases/latest
+
+Download and install [vc_redist.x64.exe](https://aka.ms/vs/16/release/vc_redist.x64.exe) before running the Windows binary.
