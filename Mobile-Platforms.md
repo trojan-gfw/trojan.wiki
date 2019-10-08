@@ -98,6 +98,9 @@ If you need bypass china domain/ip and local network,use [Kitsunebi-android](htt
           ],
           "port": -----replace with your trojan port-----,
           "network": "tcp",
+          "protocol": [
+            "tls"
+          ],
           "outboundTag": "direct"
         },
         {
