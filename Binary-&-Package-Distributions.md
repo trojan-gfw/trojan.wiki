@@ -109,8 +109,21 @@ There are two ways:
 
 **Note: The IP address of the SOCKS5 proxy is not `127.0.0.1`,  check it by running `ifconfig` or `ip addr`.**
 
-## macOS & Windows (>=Vista)
+## Windows (>=Vista)
 
 https://github.com/trojan-gfw/trojan/releases/latest
 
 Download and install [vc_redist.x64.exe](https://aka.ms/vs/16/release/vc_redist.x64.exe) before running the Windows binary.
+
+## macOS
+
+Install [homebrew](https://brew.sh) and run commands
+
+```bash
+brew tap trojan-gfw/homebrew-trojan
+brew install trojan
+```
+
+Use `brew services` to launch at login.
+
+Alternatively, download the [binary release](https://github.com/trojan-gfw/trojan/releases/latest)
