@@ -9,7 +9,7 @@
 ~~[Cigniter](https://github.com/oasiscifr/cigniter) is a user modified fork of [Igniter](https://github.com/trojan-gfw/igniter), which provides the automatic bypass mode to boost the visiting of Chinese website, as well as reduce the traffic consumption of servers. [Download the APK](https://github.com/oasiscifr/cigniter/releases).~~
 
 ### [Pharos Android](https://github.com/PharosVip/Pharos-Android-Test)
-[Pharos](https://github.com/PharosVip/Pharos-Android-Test) have implemented trojan protocol.
+[Pharos Android](https://github.com/PharosVip/Pharos-Android-Test) have implemented trojan protocol.
 
 
 ### Running in Termux
