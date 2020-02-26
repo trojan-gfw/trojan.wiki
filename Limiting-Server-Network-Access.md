@@ -2,7 +2,7 @@ For security reasons, you might want to disable trojan's access to certain endpo
 
 First, create a system user for trojan:
 ```bash
-sudo useradd -r -g trojan trojan
+sudo useradd -r trojan --shell=/usr/sbin/nologin
 ```
 so that you can run trojan with
 ```bash
