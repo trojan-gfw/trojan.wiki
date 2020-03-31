@@ -11,6 +11,8 @@
 ### [Pharos Pro](https://github.com/PharosVip/Pharos-Android-Test)
 [Pharos Pro](https://github.com/PharosVip/Pharos-Android-Test) have implemented trojan protocol.
 
+### [Walk Through](https://github.com/FaultyWorld/WalkThrough)
+[Walk Through](https://github.com/FaultyWorld/WalkThrough) is a Trojan client for Android based on Flutter. It's currently under construction.
 
 ### Running in Termux
 Trojan can be compiled in [Termux](https://termux.com), an Android terminal emulator. Follow these steps to build and install it:
