@@ -14,6 +14,9 @@
 ### [Walk Through](https://github.com/FaultyWorld/WalkThrough)
 [Walk Through](https://github.com/FaultyWorld/WalkThrough) is a Trojan client for Android based on Flutter. It's currently under construction.
 
+### [ClashForAndroid](https://github.com/Kr328/ClashForAndroid)
+[ClashForAndroid](https://github.com/Kr328/ClashForAndroid) has implemented trojan protocol.
+
 ### Running in Termux
 Trojan can be compiled in [Termux](https://termux.com), an Android terminal emulator. Follow these steps to build and install it:
 ```bash
