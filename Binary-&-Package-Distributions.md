@@ -54,6 +54,11 @@ sudo dpkg -i ../trojan_${TROJAN_DEBIAN_VERSION}_$(dpkg-architecture -q DEB_BUILD
 sudo apt purge devscripts debhelper cmake # you can remove it now
 ```
 
+### Fedora (Rawhide)
+```bash
+sudo dnf install trojan
+```
+
 ### Gentoo
 
 ```bash
