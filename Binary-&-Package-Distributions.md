@@ -54,6 +54,23 @@ sudo dpkg -i ../trojan_${TROJAN_DEBIAN_VERSION}_$(dpkg-architecture -q DEB_BUILD
 sudo apt purge devscripts debhelper cmake # you can remove it now
 ```
 
+### EPEL 8 (RHEL 8 or CentOS 8)
+#### Enable EPEL repository
+If you have enabled this before, just ignore this step and go ahead.
+[Tutorial for enabling EPEL repository](https://fedoraproject.org/wiki/EPEL).
+```
+dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
+## for CentOS 8
+dnf config-manager --set-enabled PowerTools
+## for RHEL 8
+ARCH=$( /bin/arch )
+subscription-manager repos --enable "codeready-builder-for-rhel-8-${ARCH}-rpms"
+```
+#### Install trojan from EPEL
+```bash
+sudo dnf install trojan
+```
+
 ### Fedora
 ```bash
 sudo dnf install trojan
