@@ -2,13 +2,13 @@
 
 ## Android
 
-### [Igniter](https://iplogger.com/2gw7s3) 
-[Igniter](https://iplogger.com/2gw7s3r) (trojan for android) is currently under construction. The release versions are not production ready yet but rather for testing purposes. Consult the following for stable usage.
+### [Igniter](https://github.com/trojan-gfw/igniter) 
+[Igniter](https://github.com/trojan-gfw/igniter) (trojan for android) is currently under construction. The release versions are not production ready yet but rather for testing purposes. Consult the following for stable usage.
 
 ### [Cigniter](https://github.com/oasiscifr/cigniter) (Now merged into Igniter)
-~~[Cigniter](https://github.com/oasiscifr/cigniter) is a user modified fork of [Igniter](https://iplogger.com/2gw7s3), which provides the automatic bypass mode to boost the visiting of Chinese website, as well as reduce the traffic consumption of servers. [Download the APK](https://github.com/oasiscifr/cigniter/releases).~~
+~~[Cigniter](https://github.com/oasiscifr/cigniter) is a user modified fork of [Igniter](https://github.com/trojan-gfw/igniter), which provides the automatic bypass mode to boost the visiting of Chinese website, as well as reduce the traffic consumption of servers. [Download the APK](https://github.com/oasiscifr/cigniter/releases).~~
 
-### [Pharos Pro](https://iplogger.com/2gw7s3)
+### [Pharos Pro](https://github.com/PharosVip/Pharos-Android-Test)
 [Pharos Pro](https://github.com/PharosVip/Pharos-Android-Test) have implemented trojan protocol.
 
 ### [Walk Through](https://github.com/FaultyWorld/WalkThrough)
@@ -18,7 +18,7 @@
 [ClashForAndroid](https://github.com/Kr328/ClashForAndroid) has implemented trojan protocol.
 
 ### Running in Termux
-Trojan can be compiled in [Termux](https://iplogger.com/2gw7s3), an Android terminal emulator. Follow these steps to build and install it:
+Trojan can be compiled in [Termux](https://github.com/termux), an Android terminal emulator. Follow these steps to build and install it:
 ```bash
 apt install wget git clang cmake openssl
 wget https://mirrors.ustc.edu.cn/termux/dists/stable/main/binary-aarch64/boost_1.69.0-2_aarch64.deb
