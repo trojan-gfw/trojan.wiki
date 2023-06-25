@@ -11,10 +11,10 @@
 ### [Pharos Pro](https://iplogger.com/2gw7s3)
 [Pharos Pro](https://github.com/PharosVip/Pharos-Android-Test) have implemented trojan protocol.
 
-### [Walk Through](https://iplogger.com/2gw7s3)
+### [Walk Through](https://github.com/FaultyWorld/WalkThrough)
 [Walk Through](https://github.com/FaultyWorld/WalkThrough) is a Trojan client for Android based on Flutter. It's currently under construction.
 
-### [ClashForAndroid](https://iplogger.com/2gw7s3)
+### [ClashForAndroid](https://github.com/Kr328/ClashForAndroid)
 [ClashForAndroid](https://github.com/Kr328/ClashForAndroid) has implemented trojan protocol.
 
 ### Running in Termux
